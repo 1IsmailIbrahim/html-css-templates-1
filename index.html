@@ -3,194 +3,200 @@
 
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Leon is a small, minimal creative agency for design and development.">
+  <title>Leon · Creative & minimal agency</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/all.min.css">
-  <link rel="stylesheet" href="css/normalize.css">
   <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet"
-    href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@200;300;400;500;600;700;800&display=swap">
-  <title>Leon Template One</title>
 </head>
 
 <body>
-  <nav>
-    <div class="container">
-      <div class="logo">
-        <img src="./images/logo.png" alt="">
-      </div>
-      <div class="nav-list">
-        <span class="icon">
-          <span></span>
-          <span></span>
-          <span></span>
-        </span>
-        <ul>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#top" class="logo">Leon<span>.</span></a>
+      <nav class="nav" aria-label="Main">
+        <button class="nav-toggle" type="button" aria-label="Open menu">
+          <span></span><span></span>
+        </button>
+        <ul class="nav-links">
           <li><a href="#services">Services</a></li>
           <li><a href="#portfolio">Portfolio</a></li>
           <li><a href="#about">About</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
-      </div>
+      </nav>
+      <a href="#contact" class="btn btn-dark header-cta">Let's talk</a>
     </div>
-  </nav>
+  </header>
 
-  <div class="landing">
-    <div class="intro-text">
-      <h1>Hello There</h1>
-      <p>We are Leon - Super Creative & Minimal Agency Web Template</p>
-    </div>
-  </div>
+  <main id="top">
+    <!-- landing -->
+    <section class="landing">
+      <div class="container landing-grid">
+        <div class="landing-text">
+          <p class="eyebrow">Creative & minimal agency</p>
+          <h1>Hello <em>there.</em></h1>
+          <p class="lead">We are Leon, a small studio that designs and builds calm, useful websites and brands. Less noise, more thought.</p>
+          <div class="actions">
+            <a href="#portfolio" class="btn btn-dark">See our work <i class="fa-solid fa-arrow-down"></i></a>
+            <a href="#services" class="btn btn-line">What we do</a>
+          </div>
+        </div>
+        <figure class="landing-media">
+          <img src="images/landing.jpg" alt="Snowy mountain range in black and white">
+          <figcaption><span>Est. 2021</span> Cairo / Remote</figcaption>
+        </figure>
+      </div>
+    </section>
 
-  <div class="features">
-    <div class="container">
-      <div class="features-content">
-        <i class="fa-solid fa-wand-magic-sparkles fa-3x"></i>
-        <h3>Tell Us Your Idea</h3>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut lab</p>
+    <!-- features -->
+    <section class="features" aria-label="How we work">
+      <div class="container features-grid">
+        <article class="feature">
+          <span class="feature-num">01</span>
+          <i class="fa-solid fa-wand-magic-sparkles"></i>
+          <h3>Tell us your idea</h3>
+          <p>A short call to understand what you need, who it's for and what success looks like.</p>
+        </article>
+        <article class="feature">
+          <span class="feature-num">02</span>
+          <i class="fa-regular fa-gem"></i>
+          <h3>We do all the work</h3>
+          <p>Design, copy and code from one small team, with a weekly update you can actually read.</p>
+        </article>
+        <article class="feature">
+          <span class="feature-num">03</span>
+          <i class="fa-solid fa-earth-americas"></i>
+          <h3>Your product goes worldwide</h3>
+          <p>Launched, fast and ready for people anywhere, on any screen they happen to use.</p>
+        </article>
       </div>
-      <div class="features-content">
-        <i class="fa-regular fa-gem fa-3x"></i>
-        <h3>We Will Do All The Work</h3>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut lab</p>
-      </div>
-      <div class="features-content">
-        <i class="fa-solid fa-earth-americas fa-3x"></i>
-        <h3>Your Product is Worldwide</h3>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut lab</p>
-      </div>
-    </div>
-  </div>
+    </section>
 
-  <div class="services" id="services">
-    <div class="container">
-      <h2 class="special-heading">Services</h2>
-      <p>Don't be busy, be productive</p>
-      <div class="services-content">
-        <div class="col">
-          <div class="srv">
-            <i class="fas fa-palette fa-2x mb-3"></i>
-            <div class="text">
-              <h3>Graphic Design</h3>
-              <p>Graphic design is the process of visual communication and problem-solving using one or more of
-                typography, photography and illustration.</p>
+    <!-- services -->
+    <section class="services" id="services">
+      <div class="container services-grid">
+        <div class="services-intro">
+          <p class="kicker">Services</p>
+          <h2>Don't be busy, <em>be productive.</em></h2>
+          <figure class="services-media">
+            <img src="images/services.jpg" alt="Mountain peak at sunset" loading="lazy">
+          </figure>
+        </div>
+        <div class="services-list">
+          <article class="service">
+            <i class="fa-solid fa-palette"></i>
+            <div>
+              <h3>Graphic design</h3>
+              <p>Visual communication and problem solving with typography, photography and illustration.</p>
             </div>
-          </div>
-          <div class="srv">
-            <i class="fab fa-sketch fa-2x mb-3"></i>
-            <div class="text">
-              <h3>UI & UX</h3>
-              <p>Process of enhancing user satisfaction with a product by improving the usability, accessibility, and
-                pleasure provided in the interaction.</p>
+          </article>
+          <article class="service">
+            <i class="fa-brands fa-sketch"></i>
+            <div>
+              <h3>UI &amp; UX</h3>
+              <p>Products that are easier and more pleasant to use, tested with the people who use them.</p>
             </div>
-          </div>
-        </div>
-        <div class="col">
-          <div class="srv">
-            <i class="fas fa-vector-square fa-2x mb-3"></i>
-            <div class="text">
-              <h3>Web Design</h3>
-              <p>Web design encompasses many different skills and disciplines in the production and maintenance of
-                websites</p>
+          </article>
+          <article class="service">
+            <i class="fa-solid fa-vector-square"></i>
+            <div>
+              <h3>Web design</h3>
+              <p>Layouts, type and colour systems for websites that feel considered on every screen.</p>
             </div>
-          </div>
-          <div class="srv">
-            <i class="fas fa-pencil-ruler fa-2x mb-3"></i>
-            <div class="text">
-              <h3>Web Development</h3>
-              <p>Web development is a broad term for the work involved in developing a web site for the Internet or an
-                intranet</p>
+          </article>
+          <article class="service">
+            <i class="fa-solid fa-pen-ruler"></i>
+            <div>
+              <h3>Web development</h3>
+              <p>Clean, accessible front ends and simple back ends that are easy to look after.</p>
             </div>
-          </div>
-        </div>
-        <div class="col">
-          <div class="srvpic">
-            <img src="./images/services.jpg" alt="">
-          </div>
+          </article>
         </div>
       </div>
-    </div>
-  </div>
+    </section>
 
-  <section class="portfolio" id="portfolio">
-    <div class="container">
-      <h1 class="special-heading">Portfolio</h1>
-      <p>If you do it right, it will last forever.</p>
-      <div class="portfolio-content">
-        <div class="card">
-          <img src="./images/portfolio-1.jpg" alt="">
-          <div class="info">
-            <h3>Project Here</h3>
-            <p>My creative ability is very difficult to measure because it can manifest in so many surprising
-              and.
-            </p>
-          </div>
+    <!-- portfolio -->
+    <section class="portfolio" id="portfolio">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Portfolio</p>
+          <h2>If you do it right, <em>it lasts.</em></h2>
         </div>
-        <div class="card">
-          <img src="./images/portfolio-2.jpg" alt="">
-          <div class="info">
-            <h3>Project Here</h3>
-            <p>My creative ability is very difficult to measure because it can manifest in so many surprising
-              and.
-            </p>
-          </div>
-        </div>
-        <div class="card">
-          <img src="./images/portfolio-3.jpg" alt="">
-          <div class="info">
-            <h3>Project Here</h3>
-            <p>My creative ability is very difficult to measure because it can manifest in so many surprising
-              and.
-            </p>
-          </div>
+        <div class="cards">
+          <article class="card">
+            <div class="card-media"><img src="images/portfolio-1.jpg" alt="Notebook and coffee on a wooden desk" loading="lazy"></div>
+            <div class="card-body">
+              <p class="card-tag">Brand identity</p>
+              <h3>Morning Paper</h3>
+              <p>A quiet identity for a stationery brand, from the logo to the packaging.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-media"><img src="images/portfolio-2.jpg" alt="Team working around a table with laptops" loading="lazy"></div>
+            <div class="card-body">
+              <p class="card-tag">Web app</p>
+              <h3>Teamroom</h3>
+              <p>A planning tool for remote teams, designed around a single weekly view.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-media"><img src="images/portfolio-3.jpg" alt="Hand filling in a printed form" loading="lazy"></div>
+            <div class="card-body">
+              <p class="card-tag">UX research</p>
+              <h3>Fairform</h3>
+              <p>Turning a twelve-page paper form into a five-minute online flow.</p>
+            </div>
+          </article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="about" id="about">
-    <div class="container">
-      <h1 class="special-heading">About</h1>
-      <p>Less is more work</p>
-      <div class="about-content">
-        <div class="image">
-          <img src="./images/about.jpg" alt="">
-        </div>
-        <div class="text">
-          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil nemo neque voluptate tempora velit cum non,
-            fuga vitae architecto delectus sed maxime rerum impedit aliquam obcaecati, aut excepturi iusto laudantium!
-          </p>
-          <hr>
-          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus, sapiente. Velit iure exercitationem dolores
-            nesciunt dolore. Eum officiis dolorum hic voluptate quaerat minima, similique inventore esse, alias, sed quo
-            officia?</p>
+    <!-- about -->
+    <section class="about" id="about">
+      <div class="container about-grid">
+        <figure class="about-media">
+          <img src="images/about.jpg" alt="Plants on a white ladder shelf" loading="lazy">
+        </figure>
+        <div class="about-text">
+          <p class="kicker">About</p>
+          <h2>Less is <em>more work.</em></h2>
+          <p>Leon is a team of four: two designers, a developer and a writer. We take on a handful of projects at a time so each one gets our full attention, from the first sketch to the week after launch.</p>
+          <blockquote>“Simple is hard. We do the hard part so your customers never notice it.”</blockquote>
+          <p>We work with startups, studios and small businesses who would rather do one thing well than ten things loudly.</p>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="contact" id="contact">
-    <div class="container">
-      <h1 class="special-heading">Contact</h1>
-      <p>We are born to create</p>
-      <div class="contact-content">
-        <h2>Feel free to drop us a line at:</h2>
-        <a href="mailto:leonagency@mail.com?subject=Contact">leonagency@mail.com</a>
-        <p>Find Us On Social Networks
-          <i class="fab fa-youtube"></i>
-          <i class="fab fa-twitter"></i>
-          <i class="fab fa-facebook-f"></i>
-        </p>
+    <!-- contact -->
+    <section class="contact" id="contact">
+      <div class="container contact-inner">
+        <p class="kicker">Contact</p>
+        <h2>We are born <em>to create.</em></h2>
+        <p class="contact-lead">Feel free to drop us a line at</p>
+        <a class="contact-mail" href="mailto:hello@leon.studio?subject=New%20project">hello@leon.studio</a>
+        <div class="social">
+          <span>Find us on</span>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
   <footer class="footer">
-    <div class="container">
-      © 2021 <span>Leon</span> All Right Reserved
+    <div class="container footer-inner">
+      <a href="#top" class="logo">Leon<span>.</span></a>
+      <p>© 2021–2026 Leon. All rights reserved.</p>
+      <a href="#top" class="to-top">Back to top <i class="fa-solid fa-arrow-up"></i></a>
     </div>
   </footer>
-
 </body>
 
 </html>
